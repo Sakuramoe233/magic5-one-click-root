@@ -1,8 +1,6 @@
 # Magic5 一键临时提权（PC / USB 版）
 
 > by：Yzrahanabi
->**成功欢迎打赏，努力适配OS11**
-><img width="256" height="256" alt="15e79eb7c4f9d1a09cd14f259d083a15" src="https://github.com/user-attachments/assets/8c5d0a7b-7cc2-4e63-980f-b5f52fdc3508" />
 
 > 仓库：<https://github.com/Sakuramoe233/magic5-one-click-root>
 
